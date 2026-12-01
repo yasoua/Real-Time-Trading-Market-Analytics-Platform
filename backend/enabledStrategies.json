@@ -1,0 +1,9 @@
+{
+  "liquidity": true,
+  "threeWave": true,
+  "predictive": true,
+  "volume": true,
+  "rsiSwing": true,
+  "advancedPattern": true,
+  "divergence": true
+}
